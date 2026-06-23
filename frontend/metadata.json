@@ -1,0 +1,6 @@
+{
+  "name": "PCEA St Andrew's Event Planner",
+  "description": "An elegant, lovely, and user-friendly event management system for PCEA St Andrew's Church to plan and keep records of upcoming events, organized by ministries with customizable theme colors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
